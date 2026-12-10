@@ -102,6 +102,16 @@ I'm a Computer Science graduate (B.Tech, CSBS) and aspiring **Data Engineer** wi
 
 <!--START_SECTION:repos-->
 
+### 📦 [abhijit-portfolio](https://github.com/abhijitpavse/abhijit-portfolio)
+
+No description
+
+**Language:** `TypeScript`
+
+⭐ 0 | 🍴 0
+
+---
+
 ### 📦 [python-data-analytics](https://github.com/abhijitpavse/python-data-analytics)
 
 Python programming and Data Analytics practice — from fundamentals and problem-solving to NumPy, Pandas, data manipulation, and visualization.
@@ -117,16 +127,6 @@ Python programming and Data Analytics practice — from fundamentals and problem
 No description
 
 **Language:** `Jupyter Notebook`
-
-⭐ 1 | 🍴 0
-
----
-
-### 📦 [ABHI-RUN](https://github.com/abhijitpavse/ABHI-RUN)
-
-No description
-
-**Language:** `HTML`
 
 ⭐ 1 | 🍴 0
 
